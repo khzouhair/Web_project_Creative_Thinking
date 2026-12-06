@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Invoice</title>
+	<link rel="stylesheet" href="navbar.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/foundation/6.6.3/css/foundation.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+	<script>
+		function deleteRow() {
+            console.log("Delete button clicked");
+        }
+
+        function modifyRow() {
+            console.log("Modify button clicked");
+        }
+
+        function insertRow() {
+            console.log("Insert button clicked");
+        }
+		function search() {
+            var input, filter, table, tr, td, i, txtValue;
+            input = document.getElementById("searchInput");
+            filter = input.value.toUpperCase();
+            table = document.getElementById("clientTable");
+            tr = table.getElementsByTagName("tr");
+            for (i = 0; i < tr.length; i++) {
+                td = tr[i].getElementsByTagName("td")[0]; // Change index if you want to search in different columns
+                if (td) {
+                    txtValue = td.textContent || td.innerText;
+                    if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }
+	</script>
+</head>
+<body>
+	<!-- This is the navbar -->
+	<div class="top-bar" id="responsive-menu" style="background-color: #f9f9f9;height:100px">
+		<div class="top-bar-left" style="background-color: #f9f9f9;">
+			<!-- Add margin to the menu icon -->
+			<button class="menu-icon" type="button" data-toggle="responsive-menu" style="margin-right: 50px; color: rgb(174, 0, 151);"></button>
+			<a href="#"><i class="fas fa-image"></i></a>
+		</div>
+		<div class="top-bar-right" style="background-color: #f9f9f9;">
+			<ul class="menu" style="background-color: #f9f9f9;">
+				<!-- <li><a href="#"><i class="fas fa-image"></i></a></li> -->
+				<li><a href="#">Contact</a></li>
+				<li><a href="#">About Us</a></li>
+				<li><a href="#"><i class="fas fa-cog"></i></a></li>
+				<li><a href="#"><i class="fas fa-user"></i></a></li>
+			</ul>
+		</div>
+	</div>
+	<!-- dashboard -->
+    <!-- <div class="container"> -->
+		<section id="global">
+			<div class="left-div">
+					<ul>
+						<li><a href="Client.php">Client</a></li>
+						<li><a href="Project.html">Project</a></li>
+						<li><a href="Webpage.html">Webpage</a></li>
+						<li><a href="Team.html">Team</a></li>
+						<li><a href="Feedback.html">Feedback</a></li>
+						<li><a href="Invoice.html">Invoice</a></li>
+						<li><a href="Delivery.html">Delivery</a></li>
+					</ul>
+			</div>
+			<div class="right-div">
+				<!-- Search bar -->
+				<div class="input-group">
+    				<input class="input-group-field" type="text" id="searchInput" onkeyup="search()" placeholder="Search by ID">
+    				<div class="input-group-button">
+        				<button class="button" onclick="search()">Search</button>
+    				</div>
+				</div>
+				<table id="clientTable">
+					<thead>
+					  <tr>
+						<th>ID</th>
+						<th>Amount</th>
+						<th>Date</th>
+						<th>Status</th>
+						<th>ID_Client</th>
+						<th>ID_Project</th>
+					  </tr>
+					</thead>
+					<tbody>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer content Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					  <tr>
+						<td>Content Goes Here</td>
+						<td>This is longer Content Goes Here Donec id elit non mi porta gravida at eget metus.</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+						<td>Content Goes Here</td>
+					  </tr>
+					</tbody>
+				  </table>
+				<!-- Buttons for actions -->
+				<div class="button-group">
+					<button class="button delete-button" onclick="deleteRow()">Delete</button>
+					<button class="button modify-button" onclick="modifyRow()">Modify</button>
+					<button class="button insert-button" onclick="insertRow()">Insert</button>
+			</div>
+			</div>
+		</section>
+	
+</body>
+</html>

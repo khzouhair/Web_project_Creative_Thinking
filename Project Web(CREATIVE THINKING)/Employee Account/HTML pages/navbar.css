@@ -1,0 +1,131 @@
+/* .top-bar
+{
+    background-color: rgb(205, 11, 11);
+} */
+
+.top-bar *,
+.menu-icon {
+    color: rgb(174, 0, 151) !important;
+}
+.my_class{
+    color: rgb(174, 0, 151);
+}
+
+        /* Custom styles */
+        .sidebar {
+            background-color: #f9f9f9;
+            color: rgb(174, 0, 151);
+            height: 100vh;
+            padding-top: 20px;
+            width:20%;
+        }
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+        .sidebar ul li {
+            padding: 10px 20px;
+            border-bottom: 1px solid #f9f9f9;
+        }
+        .sidebar ul li a {
+            color: rgb(174, 0, 151);
+            text-decoration: none;
+        }
+        .main-content {
+            padding: 20px;
+            width: 80%; /* Adjust main content width to fill remaining space */
+        }
+        /* .container {
+            display: flex;
+            padding: 0%;
+            margin: 0%;
+            height: 100%;
+        } */
+        #global {
+            display: flex;
+            padding: 0%;
+            margin: 0%;
+            height: 100%;
+        }
+        #global .right-div {
+            /* flex: 1; Equal width for both divs */
+            padding:1%;
+            width: 80%;
+        }
+		#global .left-div
+		{
+			padding : 0%;
+            width: 20%;
+		}
+		/* .ch
+		{
+			display : flex;
+			justify-content: center;
+            flex-direction: column;
+			width : 100%;
+            text-align: center;
+            background-color: yellow;
+		} */
+        /* .ch
+        {
+        display: flex;
+        align-items: center;
+        height: calc(100vh - 50px);
+        flex-direction: column;
+        padding: 50px 10%;
+        width: 100%
+
+        } */
+.bd
+{
+    margin:0%;
+    padding: 0%;
+}
+#global .left-div a
+{
+    color: rgb(174, 0, 151);
+    font-size: large;
+}
+/* footer */
+footer {
+    background-color: rgb(255, 212, 250);
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+footer .serv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 25px auto;
+}
+
+footer .serv img {
+    width: 40px;
+    height: 40px;
+    background-color: rgb(235, 187, 229);
+    padding: 10px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+footer .serv p {
+    color: #d2a8cc;
+}
+
+.ft {
+    text-align: center;
+    font-size: 15px;
+    padding: 10px 0;
+    background-color: #f8cbf0;
+    width: 100%;
+}
+
+.ft span {
+    color: rgb(232, 189, 234);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
